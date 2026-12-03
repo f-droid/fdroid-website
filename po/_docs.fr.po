@@ -56,7 +56,7 @@ msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: team@f-droid.org\n"
 "POT-Creation-Date: 2026-11-24 18:15+0100\n"
-"PO-Revision-Date: 2026-11-21 02:15+0000\n"
+"PO-Revision-Date: 2026-12-02 20:51+0000\n"
 "Last-Translator: Lewis Bertin <lewis@tactiqual.tech>\n"
 "Language-Team: French <https://hosted.weblate.org/projects/f-droid/website-docs/fr/>\n"
 "Language: fr\n"
@@ -64,7 +64,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n > 1;\n"
-"X-Generator: Weblate 2026.12.dev0\n"
+"X-Generator: Weblate 2026.12.1.dev0\n"
 
 #. type: Yaml Front Matter Hash Value: title
 #: _docs/All_About_Descriptions_Graphics_and_Screenshots.md
@@ -5514,38 +5514,38 @@ msgstr "Oui. Sauf dans de très rares cas (pour des raisons techniques ou histor
 #: _docs/FAQ_-_App_Developers.md
 #, no-wrap
 msgid "What about versioning?"
-msgstr ""
+msgstr "Qu'en est-il du versionnage ?"
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "Android is aware of two version information, the versionName (a user-facing string) and the versionCode (an integer that gets compared to determine what actually IS an update). For additional information, please see the [Android Developer Documentation](https://developer.android.com/studio/publish/versioning.html).  Please make sure not to have contradicting information (e.g. mismatching _AndroidManifest.xml_ and build.gradle)."
-msgstr ""
+msgstr "Android distingue deux informations de version : le versionName (une chaîne destinée à l'utilisateur) et le versionCode (un entier comparé pour déterminer ce qui constitue réellement une mise à jour). Pour plus d'informations, consultez la [documentation pour les développeurs Android](https://developer.android.com/studio/publish/versioning.html). Veillez à ne pas avoir d'informations contradictoires (par exemple un _AndroidManifest.xml_ et un build.gradle qui ne concordent pas)."
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "We try to build only what you would consider to be releases. These should have matching version names and, more importantly, matching version codes to releases you build yourself, and be built from the same code. Obviously this task is easier if your source code history is clear - for example, if releases are tagged or otherwise labeled. If you tag release, please ensure you keep the same tagging scheme, e.g. if you start using a \"v\" prefix, keep using that."
-msgstr ""
+msgstr "Nous essayons de ne compiler que ce que vous considérez comme des versions. Celles-ci doivent avoir des noms de version concordants et, surtout, des codes de version concordants avec les versions que vous compilez vous-même, et être compilées à partir du même code. Cette tâche est évidemment plus simple si l'historique de votre code source est clair, par exemple si les versions sont étiquetées ou marquées d'une autre manière. Si vous étiquetez les versions, veillez à conserver le même schéma d'étiquetage : par exemple, si vous commencez à utiliser un préfixe « v », continuez à l'utiliser."
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "We try not to build from a random repository head version."
-msgstr ""
+msgstr "Nous essayons de ne pas compiler à partir d'une révision quelconque prise au sommet du dépôt."
 
 #. type: Title ###
 #: _docs/FAQ_-_App_Developers.md
 #, no-wrap
 msgid "Do I need to tell you when I update?"
-msgstr ""
+msgstr "Dois-je vous prévenir lorsque je mets à jour mon application ?"
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "We will [detect](../Build_Metadata_Reference#UpdateCheckMode) new releases of your app and update our metadata accordingly, which will then cause us to check the code and add new builds to our system. Tags help greatly for adding new versions, but do remember to push the tags to the origin repo each time. Of course, if you move source code to a different website, you should tell us. There are currently some issues around detecting new versions when the _AndroidManifest.xml_ is moved so if there is some urgency, you can let us know if that happens."
-msgstr ""
+msgstr "Nous [détecterons](../Build_Metadata_Reference#UpdateCheckMode) les nouvelles versions de votre application et mettrons nos métadonnées à jour en conséquence, ce qui nous amènera ensuite à vérifier le code et à ajouter de nouvelles compilations à notre système. Les balises facilitent grandement l'ajout de nouvelles versions, mais n'oubliez pas d'envoyer les balises vers le dépôt d'origine à chaque fois. Bien entendu, si vous déplacez le code source vers un autre site web, vous devez nous en informer. Il existe actuellement des problèmes de détection des nouvelles versions lorsque le fichier _AndroidManifest.xml_ est déplacé ; si c'est urgent, vous pouvez nous le signaler."
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "Some app developers submit merge requests to us with all the relevant build data when they release. You don't need to do this, but it can speed things up. Historically, as a small community project, we have been slower to process updates than we'd like to be, but this situation is improving all the time."
-msgstr ""
+msgstr "Certains développeurs d'applications nous soumettent des demandes de fusion contenant toutes les données de compilation pertinentes lors de leur publication. Vous n'êtes pas obligé de le faire, mais cela peut accélérer les choses. Historiquement, en tant que petit projet communautaire, nous avons été plus lents à traiter les mises à jour que nous ne le voudrions, mais la situation s'améliore constamment."
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
@@ -5560,14 +5560,13 @@ msgstr "J'ai publié une nouvelle version. Pourquoi n'est-elle pas dans le dép�
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
-#, fuzzy
 msgid "When we detect a new release, it may take a few days to make it into the repository as the build process [has several steps](https://gitlab.com/fdroid/wiki/-/wikis/FAQ#how-long-does-it-take-for-my-app-to-show-up-on-website-and-client) and runs only once a day. Before the build has completed, the monitor page for your app will list it in [F-Droid Monitor - Need updating](https://monitor.f-droid.org/builds/needsupdate). As long as the text under *Versions* stating \"The current (recommended) version is *xxx* (version code *yyy*)\" shows the version numbers corresponding to your latest release, we detected it and the APK should be available soon. Just give it some time."
-msgstr "Lorsqu'une nouvelle version est détectée, son intégration au dépôt peut prendre quelques jours, car le processus de compilation comporte plusieurs étapes et n'est exécuté qu'une fois par jour. Avant la fin de la compilation, la page de suivi de votre application l'indiquera dans la section « F-Droid Monitor - Mise à jour requise ». Si le texte sous « Versions » indiquant « La version actuelle (recommandée) est *xxx* (code de version *yyy*) » correspond à votre dernière version, nous l'avons détectée et l'APK sera bientôt disponible. Veuillez patienter."
+msgstr "Lorsque nous détectons une nouvelle version, il peut s'écouler quelques jours avant qu'elle n'apparaisse dans le dépôt, car le processus de compilation comporte [plusieurs étapes](https://gitlab.com/fdroid/wiki/-/wikis/FAQ#how-long-does-it-take-for-my-app-to-show-up-on-website-and-client) et ne s'exécute qu'une fois par jour. Avant la fin de la compilation, la page de suivi de votre application la mentionnera dans [F-Droid Monitor - Mise à jour requise](https://monitor.f-droid.org/builds/needsupdate). Tant que le texte sous *Versions* indiquant « La version actuelle (recommandée) est *xxx* (code de version *yyy*) » affiche les numéros de version correspondant à votre dernière publication, nous l'avons détectée et l'APK devrait bientôt être disponible. Patientez un peu."
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "Another reason could be that the app failed to build. You can watch the build process on [F-Droid Monitor - Running](https://monitor.f-droid.org/builds/running) and the previous cycle in [Build](https://monitor.f-droid.org/builds/build)."
-msgstr ""
+msgstr "Une autre raison peut être que la compilation de l'application a échoué. Vous pouvez suivre le processus de compilation sur [F-Droid Monitor - En cours](https://monitor.f-droid.org/builds/running) et le cycle précédent dans [Compilation](https://monitor.f-droid.org/builds/build)."
 
 #. type: Title ###
 #: _docs/FAQ_-_App_Developers.md
@@ -5577,10 +5576,8 @@ msgstr "Et la signature ?"
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
-#, fuzzy
-#| msgid "Packages built by F-Droid are signed by F-Droid, so all apps in the [official F-Droid repo](https://f-droid.org/repo) are signed by F-Droid keys. F-Droid will generate a new key for each app that is included. All of the different APKs built from different versions of an app will be signed by the same app key. But do note: if an app is also distributed in an APK signed by the developer, like in the Google Play Store, then the F-Droid APK will have a different signature."
 msgid "Packages not setup for [reproducible builds](https://f-droid.org/docs/Reproducible_Builds/) are signed by F-Droid keys. F-Droid will generate a new key for each app that is included. All of the different APKs built from different versions of an app will be signed by the same app key. But do note: if an app is also distributed in an APK signed by the developer, like in the Google Play Store, then the F-Droid APK will have a different signature."
-msgstr "Les paquets créés par F-Droid sont signés par F-Droid. Ainsi, toutes les applications du dépôt officiel F-Droid (https://f-droid.org/repo) sont signées par des clés F-Droid. F-Droid génère une nouvelle clé pour chaque application incluse. Tous les APK issus de différentes versions d'une même application seront signés par la même clé. Attention : si une application est également distribuée sous forme d'APK signé par le développeur, comme sur le Google Play Store, l'APK F-Droid aura une signature différente."
+msgstr "Les paquets qui ne sont pas préparés pour des [compilations reproductibles](https://f-droid.org/docs/Reproducible_Builds/) sont signés avec les clés de F-Droid. F-Droid génère une nouvelle clé pour chaque application incluse. Tous les APK issus des différentes versions d'une même application sont signés avec la même clé d'application. Attention toutefois : si une application est aussi distribuée sous la forme d'un APK signé par son développeur, comme sur le Google Play Store, l'APK de F-Droid aura une signature différente."
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
@@ -5616,10 +5613,8 @@ msgstr "Des builds reproductibles sont-ils nécessaires ?"
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
-#, fuzzy
-#| msgid "No. But we do consider them best practice and hope you'll consider trying to make your app reproducible. See our [inclusion how-to](../Inclusion_How-To) for more information."
 msgid "No. But we do consider them best practice and hope you'll consider trying to make your app reproducible. See our [Submitting to F-Droid: Quick Start Guide](../Submitting_to_F-Droid_Quick_Start_Guide) for more information."
-msgstr "Non. Nous les considérons toutefois comme une bonne pratique et espérons que vous envisagerez de rendre votre application reproductible. Consultez notre [guide d'inclusion](../Inclusion_How-To) pour plus d'informations."
+msgstr "Non. Nous les considérons toutefois comme une bonne pratique et espérons que vous envisagerez de rendre votre application reproductible. Consultez notre [guide de démarrage rapide pour soumettre une application à F-Droid](../Submitting_to_F-Droid_Quick_Start_Guide) pour plus d'informations."
 
 #. type: Title ###
 #: _docs/FAQ_-_App_Developers.md
@@ -5629,9 +5624,8 @@ msgstr "Comment puis-je gérer l'erreur « fsck dans l'objet empaqueté » pour 
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
-#, fuzzy
 msgid "In order to ensure that our _buildserver_ gets the exact same commits as you put into _git_, [`git fsck`](https://git-scm.com/docs/git-fsck#_fsck_messages) is enabled by default whenever new commits are fetched.  Enabling _git fsck_ [ensures](https://web.archive.org/web/20230407012910/https://groups.google.com/g/binary-transparency/c/f-BI4o8HZW0)  that the commits [match](https://git-scm.com/docs/git-fsck#_discussion) their SHA1 checksum.  Sometimes, _git_ repos have corrupt but usable commits in them that cannot be changed since the whole history is based on the corrupt commit.  For those cases, we have the [_skipList_](https://git-scm.com/docs/git-fsck#Documentation/git-fsck.txt-fsckskipList)  functionality in [_fdroiddata_](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/14014/diffs)"
-msgstr "Afin de garantir que notre serveur de compilation reçoive exactement les mêmes commits que ceux que vous avez placés dans Git, la commande `git fsck` est activée par défaut lors de la récupération de nouveaux commits. L'activation de `git fsck` garantit que les commits correspondent à leur somme de contrôle SHA1. Il arrive que des dépôts Git contiennent des commits corrompus mais utilisables, qui ne peuvent être modifiés car l'historique complet repose sur le commit corrompu.  Pour ces cas, nous avons la fonctionnalité [_skipList_](https://git-scm.com/docs/git-fsck#Documentation/git-fsck.txt-fsckskipList) dans [_fdroiddata_](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/14014/diffs)"
+msgstr "Pour que notre _buildserver_ reçoive exactement les mêmes commits que ceux que vous avez placés dans _git_, [`git fsck`](https://git-scm.com/docs/git-fsck#_fsck_messages) est activé par défaut à chaque récupération de nouveaux commits. L'activation de _git fsck_ [garantit](https://web.archive.org/web/20230407012910/https://groups.google.com/g/binary-transparency/c/f-BI4o8HZW0) que les commits [correspondent](https://git-scm.com/docs/git-fsck#_discussion) à leur somme de contrôle SHA1. Il arrive que des dépôts _git_ contiennent des commits corrompus mais utilisables, qui ne peuvent pas être modifiés, car tout l'historique repose sur le commit corrompu. Pour ces cas, nous disposons de la fonctionnalité [_skipList_](https://git-scm.com/docs/git-fsck#Documentation/git-fsck.txt-fsckskipList) dans [_fdroiddata_](https://gitlab.com/fdroid/fdroiddata/-/merge_requests/14014/diffs)"
 
 #. type: Title ###
 #: _docs/FAQ_-_App_Developers.md
@@ -5642,66 +5636,66 @@ msgstr "Puis-je gérer mon propre dépôt de paquets F-Droid ?<a name=\"Can_I_
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "Yes! You can also setup and run your own F-Droid repository of apps and other packages.  If you also release your own app via other app stores, like Google Play, we recommend that you also include those releases in your own binary repo, for among other reasons, this will provide a source of APKs for [reproducible builds](../Reproducible_Builds).  This repository can be a \"[simple binary repo](../Setup_an_F-Droid_App_Repo)\", which does not use the _fdroidserver_ build system, or you could host your own mirror of the full F-Droid.org repo."
-msgstr ""
+msgstr "Oui ! Vous pouvez aussi configurer et exécuter votre propre dépôt F-Droid d'applications et d'autres paquets. Si vous publiez aussi votre application sur d'autres magasins, comme Google Play, nous vous recommandons d'inclure ces versions dans votre propre dépôt binaire, car cela fournira notamment une source d'APK pour les [compilations reproductibles](../Reproducible_Builds). Ce dépôt peut être un « [dépôt binaire simple](../Setup_an_F-Droid_App_Repo) », qui n'utilise pas le système de compilation _fdroidserver_, ou vous pouvez héberger votre propre miroir du dépôt complet de F-Droid.org."
 
 #. type: Title ###
 #: _docs/FAQ_-_App_Developers.md
 #, no-wrap
 msgid "Can I see who's installing my app?"
-msgstr ""
+msgstr "Puis-je savoir qui installe mon application ?"
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "No. While information and metrics about installations would be interesting and useful to you, it would also require us to track and monitor our users, something we won't do. We don't have any information about what apps or versions people install, whether they keep them installed, what other software or OS version they're running, or indeed anything else, so we can't pass that information on to you."
-msgstr ""
+msgstr "Non. Bien que des informations et des statistiques sur les installations seraient intéressantes et utiles pour vous, cela nous obligerait à suivre et à surveiller nos utilisateurs, ce que nous ne ferons pas. Nous ne disposons d'aucune information sur les applications ou les versions que les utilisateurs installent, sur le fait qu'ils les conservent, sur les autres logiciels ou la version du système d'exploitation qu'ils utilisent, ni, d'ailleurs, sur quoi que ce soit d'autre. Nous ne pouvons donc pas vous transmettre ces informations."
 
 #. type: Title ###
 #: _docs/FAQ_-_App_Developers.md
 #, no-wrap
 msgid "Can I track users from my app?"
-msgstr ""
+msgstr "Puis-je suivre les utilisateurs depuis mon application ?"
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "You can, but if you include any kind of tracking or analytics in your application (even sending crash reports) this must be something that the user explicitly opts **in** to - i.e. you ask them on first run, before sending anything anywhere, or there's a preference that defaults to OFF.  In all other cases, we may still include the app, but it will be flagged with our 'Tracking' Anti-Feature, which means users will only ever see the app if they choose to view such apps."
-msgstr ""
+msgstr "Vous le pouvez, mais si votre application comporte une forme de suivi ou d'analyse (même l'envoi de rapports de plantage), l'utilisateur doit y consentir **explicitement**, c'est-à-dire qu'il doit être sollicité dès le premier lancement, avant tout envoi de données, ou bien une préférence doit être désactivée par défaut. Dans tous les autres cas, nous pouvons tout de même inclure l'application, mais elle sera signalée par notre anti-fonctionnalité « Tracking », ce qui signifie que les utilisateurs ne verront l'application que s'ils choisissent d'afficher ce type d'applications."
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "Additionally, note that third party analytics libraries that come in the form of proprietary software (for example, Google Analytics or Flurry)  are not acceptable here."
-msgstr ""
+msgstr "Notez par ailleurs que les bibliothèques d'analyse tierces sous forme de logiciels propriétaires (par exemple Google Analytics ou Flurry) ne sont pas acceptées ici."
 
 #. type: Title ###
 #: _docs/FAQ_-_App_Developers.md
 #, no-wrap
 msgid "Can I include advertising?"
-msgstr ""
+msgstr "Puis-je inclure de la publicité ?"
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "Yes, but:"
-msgstr ""
+msgstr "Oui, mais :"
 
 #. type: Bullet: '1. '
 #: _docs/FAQ_-_App_Developers.md
 msgid "Many users don't like ads and find them intrusive. We flag applications that include ads, so people know what they're getting.  They can choose whether or not these apps will be shown to them."
-msgstr ""
+msgstr "De nombreux utilisateurs n'aiment pas les publicités et les trouvent intrusives. Nous signalons les applications qui contiennent de la publicité, afin que les gens sachent ce qu'ils obtiennent. Ils peuvent choisir d'afficher ou non ces applications."
 
 #. type: Bullet: '2. '
 #: _docs/FAQ_-_App_Developers.md
 msgid "Frequently incorporating ads into an app is done by including proprietary software in the form of a binary library (jar file).  Obviously this would make your app ineligible for inclusion."
-msgstr ""
+msgstr "L'intégration de publicités dans une application passe souvent par l'inclusion de logiciels propriétaires sous forme de bibliothèque binaire (fichier jar). Cela rendrait évidemment votre application non éligible à l'intégration."
 
 #. type: Title ###
 #: _docs/FAQ_-_App_Developers.md
 #, no-wrap
 msgid "Which libraries and dependencies are good to use?"
-msgstr ""
+msgstr "Quelles bibliothèques et dépendances peut-on utiliser ?"
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "To be FLOSS, your entire app has to be, including dependencies. If you use Non-Free/proprietary libraries, we cannot build your app and thus it cannot be included in our mainline repository (see \"Can I run my own app repo?\" in that case). Unfortunately that rules out any libraries that are part of the \"Google repository\" from the SDK manager (e.g.  play-services, fabric, firebase) -- only the \"Android support repository\" is allowed."
-msgstr ""
+msgstr "Pour être FLOSS, l'application entière doit l'être, dépendances comprises. Si vous utilisez des bibliothèques non libres ou propriétaires, nous ne pouvons pas compiler votre application et elle ne peut donc pas être intégrée à notre dépôt principal (dans ce cas, voir « Puis-je gérer mon propre dépôt de paquets F-Droid ? »). Malheureusement, cela exclut toutes les bibliothèques faisant partie du « Google repository » du gestionnaire de SDK (par exemple play-services, fabric, firebase) : seul le « Android support repository » est autorisé."
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
@@ -5711,17 +5705,17 @@ msgstr "Pour les ressources externes, veuillez vous limiter aux dépôts reconnu
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "If you require dependencies that are not available through those repositories, please do not use binary jar files directly, but provide an easy way to build them from source: e.g. by providing a \"pre-build\" script, by including them to your actual build process (gradle task) and including the library source in your project (hard or by submodule)."
-msgstr ""
+msgstr "Si vous avez besoin de dépendances qui ne sont pas disponibles dans ces dépôts, n'utilisez pas directement de fichiers jar binaires. Fournissez plutôt un moyen simple de les compiler à partir des sources : par exemple, en fournissant un script de « pré-compilation », en les intégrant à votre processus de compilation réel (tâche Gradle) et en incluant le code source de la bibliothèque dans votre projet (directement ou par sous-module)."
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "Replacements for known \"usual suspects\":"
-msgstr ""
+msgstr "Remplacements pour les « suspects habituels » connus :"
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "Note, that all of following are just subjective popularity-based suggestions; there may be other FOSS projects better suited for your needs."
-msgstr ""
+msgstr "Notez que toutes les suggestions suivantes ne sont que des propositions subjectives fondées sur la popularité ; d'autres projets FOSS pourraient mieux convenir à vos besoins."
 
 #. type: Bullet: '* '
 #: _docs/FAQ_-_App_Developers.md
@@ -5742,12 +5736,12 @@ msgstr "Google Maps — OpenStreetMap, par exemple via [mapsforge](http://www.ma
 #: _docs/FAQ_-_App_Developers.md
 #, no-wrap
 msgid "Aren't Google's SDK and libraries free, open source software?"
-msgstr ""
+msgstr "Le SDK et les bibliothèques de Google ne sont-ils pas des logiciels libres et open source ?"
 
 #. type: Plain text
 #: _docs/FAQ_-_App_Developers.md
 msgid "While much of Android is free open source software, much of it is not at all.  The Android SDK binaries is made available by Google under a proprietary license but almost all of the source code for the Android SDK is available under the Apache license.  Google APIs, used for building apps using Google Services like Maps, GCM, etc, are free to the extent that the library comes pre-installed on the device.  Almost all of the Google libraries, like Play Services, Google Admob, and GCM, are proprietary and cannot be included in the main F-Droid repository."
-msgstr ""
+msgstr "Bien qu'une grande partie d'Android soit un logiciel libre et open source, une grande partie ne l'est pas du tout. Les binaires du SDK Android sont mis à disposition par Google sous licence propriétaire, mais presque tout le code source du SDK Android est disponible sous licence Apache. Les API Google, utilisées pour développer des applications s'appuyant sur les services Google comme Maps, GCM, etc., sont libres dans la mesure où la bibliothèque est préinstallée sur l'appareil. Presque toutes les bibliothèques Google, comme Play Services, Google AdMob et GCM, sont propriétaires et ne peuvent pas être intégrées au dépôt principal de F-Droid."
 
 #. type: Title ###
 #: _docs/FAQ_-_App_Developers.md
