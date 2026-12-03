@@ -34,7 +34,7 @@ new device such as a Raspberry Pi based on the available documentation.
 Challenges being faced during porting were also mentioned. Also, available
 alternatives were highlighted.
 
-Porting Android to Raspberry pi is a cool project. Making a custom build
+Porting Android to Raspberry Pi is a cool project. Making a custom build
 is a bit hectic given the requirements needed to make a custom
 build of AOSP. The [Official documentation](https://source.android.com/docs/setup/start/requirements)
 mentions that Google uses a computer with 72 CPUs, 400GB of Hard Disk and 64 GB
@@ -94,7 +94,7 @@ test and gained a few more users.
 
 ## Who ensures the apps are malware free?
 
-This is where the work that [Licaon_Kter](https://gitlab.com/licaon-kter),[Linsui](https://gitlab.com/linsui)
+This is where the work that [Licaon_Kter](https://gitlab.com/licaon-kter), [Linsui](https://gitlab.com/linsui)
 and [ducknii](https://gitlab.com/seekme-seekyou) and other F-Droid data team
 members was highlighted. I explained the [app submission policy](https://f-droid.org/en/docs/Submitting_to_F-Droid_Quick_Start_Guide/)
 and emphasized the [inclusion policy](https://f-droid.org/en/docs/Inclusion_Policy/).
@@ -114,11 +114,11 @@ using the tools provided by fdroid.
 The first approach was through showcasing
 [fdroidserver](https://f-droid.org/docs/Installing_the_Server_and_Repo_Tools/)
 and how it could be used to create the custom repositories. From
-creating the repo, uploading the apk, pushing it to the cloud provider,
+creating the repo, uploading the APK, pushing it to the cloud provider,
 and scanning the QR code using the F-Droid client.
 This was a bit difficult for people new to the project to follow
 because of all the required pre-requisite knowledge, high level concepts presented
-and command line use.However, fans of the Linux terminal and more technical users
+and command line use. However, fans of the Linux terminal and more technical users
 loved it.
 
 The second approach was [Repomaker](https://f-droid.org/en/repomaker/).
