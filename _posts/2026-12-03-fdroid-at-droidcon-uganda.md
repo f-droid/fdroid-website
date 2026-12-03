@@ -4,7 +4,7 @@ title: "F-Droid at Droidcon Uganda 2026"
 author: "paulali"
 ---
 
-![]({% asset posts/2026-11-11-fdroid-at-droidcon-uganda/droidcon-voulnteers-who-helped-run-the-booth.jpg %})<br/>
+![]({% asset posts/2026-12-03-fdroid-at-droidcon-uganda/droidcon-voulnteers-who-helped-run-the-booth.jpg %})<br/>
 *Volunteers who helped to run the F-droid booth*
 
 [Droidcon Uganda 2026](https://archive.ph/Ptz1F) took place on the 28th and the
@@ -64,13 +64,13 @@ to know more about the talk.
 
 We turned a table and cloth to a full F-Droid booth.
 
-![]({% asset posts/2026-11-11-fdroid-at-droidcon-uganda/rollup-banner.jpg %})<br/>
+![]({% asset posts/2026-12-03-fdroid-at-droidcon-uganda/rollup-banner.jpg %})<br/>
 *F-Droid Rollup banner*
 
-![]({% asset posts/2026-11-11-fdroid-at-droidcon-uganda/some-merch-for-the-booth.jpg %})<br/>
+![]({% asset posts/2026-12-03-fdroid-at-droidcon-uganda/some-merch-for-the-booth.jpg %})<br/>
 *Some Merch for the booth*
 
-![]({% asset posts/2026-11-11-fdroid-at-droidcon-uganda/stickers-and-some-more-stuff.jpg %})<br/>
+![]({% asset posts/2026-12-03-fdroid-at-droidcon-uganda/stickers-and-some-more-stuff.jpg %})<br/>
 *Tokens of appreciations after learning about F-Droid :)*
 
 There was a lot of interest in F-Droid at the event. The attendees, mostly
@@ -163,7 +163,7 @@ F-Droid and its capabilities.That also counts as contributing to F-Droid!
 
 # Conclusion
 
-![]({% asset posts/2026-11-11-fdroid-at-droidcon-uganda/happy-folks-who-learnt-about-fdoid.jpg %})<br/>
+![]({% asset posts/2026-12-03-fdroid-at-droidcon-uganda/happy-folks-who-learnt-about-fdroid.jpg %})<br/>
 *Some of the people who can talk about F-droid confidently*
 
 We gave out all of the t-shirts and stickers that we had. The Droidcon Uganda community
