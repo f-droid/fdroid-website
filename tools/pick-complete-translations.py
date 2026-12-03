@@ -39,7 +39,7 @@ for component in COMPONENTS:
     url = f"https://hosted.weblate.org/api/components/f-droid/{component}/statistics/?format=json"
     r = requests.get(url)
     r.raise_for_status()
-    for entry in r.json()["results"]:
+    for entry in sorted(r.json()["results"], key=lambda d: d["code"]):
         locale = entry["code"]
         if locale not in site_languages:
             continue
