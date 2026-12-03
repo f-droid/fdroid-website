@@ -79,10 +79,10 @@ The first part of the metadata is totally descriptive, including `AntiFeatures`,
 `OpenCollective`, `Bitcoin`, and `Litecoin`. These information is displayed in
 the client and website.
 
-The second part controls how to build the apk. It includes:
+The second part controls how to build the APK. It includes:
 
 * `RepoType` and `Repo`, the metadata of the VCS of the source code
-* `Builds`, a list of build blocks each of which corresponds to an apk which has been built or will be built
+* `Builds`, a list of build blocks each of which corresponds to an APK which has been built or will be built
 * `Binaries` and `AllowedAPKSigningKeys`, the metadata of the reference binary for reproducible build
 
 When there is a new build block in `Builds`, _fdroidserver_ start a build according to it. For example,
@@ -112,8 +112,8 @@ defined in `scandelete` is removed. Then _fdroidserver_ runs Gradle command to b
   gradle assembleFullRelease -Pstrict.release
 ```
 
-The apk is found in the default path of a Gradle project and it's checked to ensure it has the correct `versionName`
-and `versionCode`. Finally, this apk will be signed and published along with other apks.
+The APK is found in the default path of a Gradle project and it's checked to ensure it has the correct `versionName`
+and `versionCode`. Finally, this APK will be signed and published along with other APKs.
 
 The last part is about how we should update the app, including `AutoUpdateMode`,
 `UpdateCheckMode`, `UpdateCheckIgnore`, `VercodeOperation`, `UpdateCheckName`, `UpdateCheckData`, `CurrentVersion`,
@@ -146,7 +146,7 @@ descriptive information so that the user can know the app and its author better.
 Then add the `Repo` info and a build block in `Builds`. For Gradle apps this is simple. And popular
 toolchains, e.g., Flutter are also covered by our templates. If your app is built with other toolchains
 and you can't find example in _fdroiddata_, you can define all the build steps with `sudo`, `prebuild` and `build`
-manually. The `output` must be set so that _fdroidserver_ can find the apk.
+manually. The `output` must be set so that _fdroidserver_ can find the APK.
 
 ## Autoupdate configuration
 
@@ -164,18 +164,18 @@ to extract them and won't run the Gradle code.
 
 ## Setup ABI split
 
-It's not a hard requirement to setup ABI split but if the apk is large and ABI split
-can reduce the apk size effectively, this is highly encouraged.
+It's not a hard requirement to setup ABI split but if the APK is large and ABI split
+can reduce the APK size effectively, this is highly encouraged.
 
-Currently there is no special support for ABI split. So every apk should be added
+Currently there is no special support for ABI split. So every APK should be added
 as a build block, with different version code and build steps. You can use different
 Gradle flavors or properties to build different native libs. You can also patch
-the code in `prebuild` to control the ABI. These apks with different ABIs will be
+the code in `prebuild` to control the ABI. These APKs with different ABIs will be
 built one by one. Please note that the version codes of different ABIs must be
-set specially. F-Droid clients always updates the app to the apk with the highest
+set specially. F-Droid clients always updates the app to the APK with the highest
 version code that can be installed on the device, so generally the version codes should
 have such an order: armeabi-v7a < arm64-v8a < x86 < x86\_64. Because _fdroidserver_
-only keeps the apks with the highest version codes in the `repo` and others are moved
+only keeps the APKs with the highest version codes in the `repo` and others are moved
 to `archive`, the version codes of a new version must be higher than the version codes
 of an old version. In other words, the digits representing the ABI must be put at the lowest
 position of the version codes. The `VercodeOperation` needs to be set to calculate the
@@ -229,7 +229,7 @@ For more information, see:
 The initial build metadata may not work as expect. We need to test it. If you have
 _fdroidserver_ installed, run `fdroid lint <appid>` to get some hints about general
 issues and `fdroid rewritemeta <appid>` to format the metadata file. Then we can
-try building the apk with the metadata. If you want to go the hard way, please read
+try building the APK with the metadata. If you want to go the hard way, please read
 [the doc](../Build_Server_Setup) about how to run the build locally. Instead, you
 can use our CI to test your metadata easily. Commit and push your changes to your
 fork. The pipelines will be triggered automatically. If all the pipelines pass,

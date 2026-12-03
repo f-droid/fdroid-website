@@ -61,7 +61,7 @@ doesn't have auto update enabled, or auto update doesn't work, you can update
 it manually and fix the auto update. The procedure for updating apps is similar
 to adding new apps: changes are applied to the metadata in the _fdroiddata_
 git repository. You need to copy the last build block (or blocks if there are
-more than one apks for the same version), append it to `Builds` and update the
+more than one APKs for the same version), append it to `Builds` and update the
 `versionName`, `versionCode` and `commit`. Other fields may also need to be update
 as needed. `CurrentVersion` and `CurrentVersionCode` should also be updated.
 

@@ -107,7 +107,7 @@ APKSigningBlock  APKSigningBlockOffset  MANIFEST.MF  YOURKEY.RSA  YOURKEY.SF
 
 ### Tools
 
-#### Diffing the apk
+#### Diffing the APK
 
 We recommend using [`diffoscope`](https://diffoscope.org/) for easily
 finding the difference between the reference APK provided by the app
