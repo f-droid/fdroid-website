@@ -6,6 +6,7 @@
 import glob
 import os
 import re
+import sys
 import yaml
 
 
@@ -132,6 +133,8 @@ with open('_config.yml') as fp:
     for locale in config['languages']:
         for f in glob.glob('po/_*.%s.po' % locale):
             filelist.append(f)
+if len(sys.argv) > 1 and sys.argv[1] == '--all':
+    config['languages'] = sorted({l.split('.')[1] for l in glob.glob('po/_*.*.po')})
 
 for f in sorted(filelist):
     with open(f) as fp:
