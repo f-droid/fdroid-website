@@ -11,10 +11,10 @@ set -e
 set -x
 apt-get update
 apt-get -qy install --no-install-recommends ca-certificates git yq
+# This job always sets up the master branch to work in, even when
+# pulling in from a dev branch.
 git checkout master
-# To temporarily use a different fork, comment out the two lines below
-# and run `git remote set-url origin` in the git repo where this runs.
-git fetch https://hosted.weblate.org/git/f-droid/website
+git fetch $STAGING_DEPLOY_FORK $STAGING_DEPLOY_BRANCH
 git reset --hard FETCH_HEAD
 set +x
 
