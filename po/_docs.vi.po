@@ -359,7 +359,7 @@ msgstr ""
 #, fuzzy
 #| msgid "`src/<buildFlavor>/fastlane/metadata/<locale>/`"
 msgid "`src/<buildFlavor>/fastlane/metadata/android/<locale>/`"
-msgstr "`src/<buildFlavor>/fastlane/metadata/<locale>/`"
+msgstr "`src/<buildFlavor>/fastlane/metadata/android/<locale>/`"
 
 #. type: Plain text
 #: _docs/All_About_Descriptions_Graphics_and_Screenshots.md
@@ -371,7 +371,7 @@ msgstr ""
 #, fuzzy
 #| msgid "`<subdir>/fastlane/metadata/<locale>/`"
 msgid "`<subdir>/fastlane/metadata/android/<locale>/`"
-msgstr "`<subdir>/fastlane/metadata/<locale>/`"
+msgstr "`<subdir>/fastlane/metadata/android/<locale>/`"
 
 #. type: Plain text
 #: _docs/All_About_Descriptions_Graphics_and_Screenshots.md
@@ -6542,7 +6542,7 @@ msgstr ""
 #: _docs/Government_Requests.md
 #, no-wrap
 msgid "<hr />\n"
-msgstr ""
+msgstr "<hr />\n"
 
 #. type: Plain text
 #: _docs/Government_Requests.md
@@ -9549,6 +9549,22 @@ msgid ""
 "    }\n"
 "}\n"
 msgstr ""
+"import com.android.build.gradle.LibraryExtension\n"
+"subprojects {\n"
+"    plugins.withId(\"com.android.library\") {\n"
+"        if (name == \"jni\") {\n"
+"            extensions.configure<LibraryExtension>(\"android\") {\n"
+"                defaultConfig {\n"
+"                    externalNativeBuild {\n"
+"                        cmake {\n"
+"                            arguments += \"-DCMAKE_SHARED_LINKER_FLAGS=-Wl,--build-id=none\"\n"
+"                        }\n"
+"                    }\n"
+"                }\n"
+"            }\n"
+"        }\n"
+"    }\n"
+"}\n"
 
 #. type: Plain text
 #: _docs/Reproducible_Builds.md
@@ -12135,17 +12151,17 @@ msgstr ""
 #. type: Bullet: '* '
 #: _docs/Whitelabel_Builds.md
 msgid "`/system_ext/etc/fdroid/additional_repos.json`"
-msgstr ""
+msgstr "`/system_ext/etc/fdroid/additional_repos.json`"
 
 #. type: Bullet: '* '
 #: _docs/Whitelabel_Builds.md
 msgid "`/product/etc/fdroid/additional_repos.json`"
-msgstr ""
+msgstr "`/product/etc/fdroid/additional_repos.json`"
 
 #. type: Bullet: '* '
 #: _docs/Whitelabel_Builds.md
 msgid "`/vendor/etc/fdroid/additional_repos.json`"
-msgstr ""
+msgstr "`/vendor/etc/fdroid/additional_repos.json`"
 
 #. type: Title ####
 #: _docs/Whitelabel_Builds.md
@@ -12195,17 +12211,17 @@ msgstr ""
 #. type: Bullet: '* '
 #: _docs/Whitelabel_Builds.md
 msgid "`/system_ext/etc/[packageName]/additional_repos.json`"
-msgstr ""
+msgstr "`/system_ext/etc/[packageName]/additional_repos.json`"
 
 #. type: Bullet: '* '
 #: _docs/Whitelabel_Builds.md
 msgid "`/product/etc/[packageName]/additional_repos.json`"
-msgstr ""
+msgstr "`/product/etc/[packageName]/additional_repos.json`"
 
 #. type: Bullet: '* '
 #: _docs/Whitelabel_Builds.md
 msgid "`/vendor/etc/[packageName]/additional_repos.json`"
-msgstr ""
+msgstr "`/vendor/etc/[packageName]/additional_repos.json`"
 
 #. type: Plain text
 #: _docs/Whitelabel_Builds.md
@@ -12217,7 +12233,7 @@ msgstr ""
 #, fuzzy
 #| msgid "fdroid build org.fdroid.fdroid:16\n"
 msgid "`org.fdroid.fdroid`"
-msgstr "fdroid build org.fdroid.fdroid:16\n"
+msgstr "`org.fdroid.fdroid`"
 
 #. type: Bullet: '* '
 #: _docs/Whitelabel_Builds.md
