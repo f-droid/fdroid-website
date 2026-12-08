@@ -130,11 +130,11 @@ os.chdir(os.path.join(os.path.dirname(__file__), '..'))
 filelist = []
 with open('_config.yml') as fp:
     config = yaml.safe_load(fp)
-    for locale in config['languages']:
-        for f in glob.glob('po/_*.%s.po' % locale):
-            filelist.append(f)
 if len(sys.argv) > 1 and sys.argv[1] == '--all':
     config['languages'] = sorted({l.split('.')[1] for l in glob.glob('po/_*.*.po')})
+for locale in config['languages']:
+    for f in glob.glob('po/_*.%s.po' % locale):
+        filelist.append(f)
 
 for f in sorted(filelist):
     with open(f) as fp:
