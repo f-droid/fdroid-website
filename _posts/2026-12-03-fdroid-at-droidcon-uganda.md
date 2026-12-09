@@ -5,7 +5,7 @@ author: "paulali"
 ---
 
 ![]({% asset posts/2026-12-03-fdroid-at-droidcon-uganda/droidcon-voulnteers-who-helped-run-the-booth.jpg %})<br/>
-*Volunteers who helped to run the F-droid booth*
+*Volunteers who helped to run the F-Droid booth*
 
 [Droidcon Uganda 2026](https://archive.ph/Ptz1F) took place on the 28th and the
 29th of October 2026. It was a two-day event filled with learning, networking and
@@ -164,7 +164,7 @@ F-Droid and its capabilities.That also counts as contributing to F-Droid!
 # Conclusion
 
 ![]({% asset posts/2026-12-03-fdroid-at-droidcon-uganda/happy-folks-who-learnt-about-fdroid.jpg %})<br/>
-*Some of the people who can talk about F-droid confidently*
+*Some of the people who can talk about F-Droid confidently*
 
 We gave out all of the t-shirts and stickers that we had. The Droidcon Uganda community
 has shown F-Droid support beyond measure.
