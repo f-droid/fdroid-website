@@ -88,16 +88,16 @@ the booth.
 The high quality of free and open source applications available on f-droid.org
 was the main selling point. Visitors to the booth could not believe that there
 was a place from where privacy preserving apps that do not serve any ads could be
-downloaded from. Notable YouTube clients like [NewPipe](https://f-droid.org/en/packages/org.schabi.newpipe/)
-and [Noutube](https://f-droid.org/en/packages/jp.nonbili.noutube/) were put to the
+downloaded from. Notable YouTube clients like [NewPipe](https://f-droid.org/packages/org.schabi.newpipe/)
+and [Noutube](https://f-droid.org/packages/jp.nonbili.noutube/) were put to the
 test and gained a few more users.
 
 ## Who ensures the apps are malware free?
 
 This is where the work that [Licaon_Kter](https://gitlab.com/licaon-kter), [Linsui](https://gitlab.com/linsui)
 and [ducknii](https://gitlab.com/seekme-seekyou) and other F-Droid data team
-members was highlighted. I explained the [app submission policy](https://f-droid.org/en/docs/Submitting_to_F-Droid_Quick_Start_Guide/)
-and emphasized the [inclusion policy](https://f-droid.org/en/docs/Inclusion_Policy/).
+members was highlighted. I explained the [app submission policy](https://f-droid.org/docs/Submitting_to_F-Droid_Quick_Start_Guide/)
+and emphasized the [inclusion policy](https://f-droid.org/docs/Inclusion_Policy/).
 
 Given that we use a hybrid approach of human contributors and automated checks,
 this has ensured that our users are able to get
@@ -121,7 +121,7 @@ because of all the required pre-requisite knowledge, high level concepts present
 and command line use. However, fans of the Linux terminal and more technical users
 loved it.
 
-The second approach was [Repomaker](https://f-droid.org/en/repomaker/).
+The second approach was [Repomaker](https://f-droid.org/repomaker/).
 The [Repomaker Demo instance](https://repomakerdemo.fdroid.net/) was used. I took
 participants through creating a repo, adding an app to it and publishing the repo.
 It was better received by the less technical users because of the user interface
@@ -130,10 +130,10 @@ demo instance!
 
 ## F-Droid is under threat...
 
-Some of the participants visited the [website](https://f-droid.org/en/) and
+Some of the participants visited the [website](https://f-droid.org/) and
 saw the banner 
 > F-Droid is under threat. Google is changing the way you install apps on your
-device. We need your help. https://keepandroidopen.org/ 
+device. We need your help. [keepandroidopen.org](https://keepandroidopen.org/)
 
 There was some awareness on Google changing the way apps were being installed
 on Android. It was easy to explain to them why the changes made by Google
@@ -150,7 +150,7 @@ and we would appreciate a bit of help.
 
 Participants were pointed to various sub-projects such as the
 [website](https://gitlab.com/fdroid/fdroid-website), [client](https://gitlab.com/fdroid/fdroidclient),
-[repomaker](https://gitlab.com/fdroid/repomaker), documentation and [translations](https://f-droid.org/en/docs/Translation_and_Localization/).
+[repomaker](https://gitlab.com/fdroid/repomaker), documentation and [translations](https://f-droid.org/docs/Translation_and_Localization/).
 We urged them to contribute to help the project become more robust and fill
 in where there are shortcomings.
 
