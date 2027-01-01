@@ -34,17 +34,17 @@ The F-Droid infrastructure compiles applications from publicly accessible source
 
 ## Quality Control
 
-The applications should also meet some basic quality requirements when they are added to the repo.
+Applications submitted to the repository must meet the following minimum quality standards:
 
-1. The application should be actively maintained when it's included and the author should commit to provide ongoing maintenance. Applications that are deprecated or unmaintained shouldn't be included.
-1. The application should be functional and implement all the features described in the description.
-1. The application should provide native features and enhancements when it wraps a website.
-1. The application should be useful to end users. Demo applications shouldn't be included.
-1. The application should provide some unique value. Applications that perform only minor rebranding and lack meaningful improvements over other actively maintained applications in the repo shouldn't be included.
-1. The application should have been actively developed for at least 6 months in public, unless:
-    1. The application has been proven to have some users.
-    1. The author has been maintaining other apps on F-Droid.
-    1. The application is developed only for an event.
+1. Active maintenance: The application must be actively maintained at the time of inclusion. Authors are expected to commit to providing ongoing maintenance. Deprecated, abandoned, or otherwise unmaintained applications are not eligible for inclusion.
+2. Functionality: The application must be functional and implement the features and capabilities advertised in its description.
+3. Native integration: Applications that primarily wrap or embed a website must provide meaningful native features or enhancements beyond simply displaying the website.
+4. Practical usefulness: The application must provide practical value to end users. Demo applications, proof-of-concept projects, and applications without a meaningful end-user purpose are not eligible.
+5. Unique value: The application must offer meaningful functionality, improvements, or other benefits. Applications that amount to minor rebranding or duplication, without providing substantial value beyond existing actively maintained applications in the repository, are generally not eligible.
+6. The application must have been actively developed in public for at least six months before a merge request is submitted. This requirement helps ensure that submissions demonstrate sustained development and maturity while respecting the limited time and capacity of our contributors.  Merge requests that do not meet this requirement will generally not be considered, unless one of the following exceptions applies:
+    1. Established user base: The application has demonstrated an active user base, supported by evidence beyond download statistics alone.
+    2. F-Droid contributor history: The author has an established track record of maintaining other applications in F-Droid.
+    3. Event-specific applications: The application has been developed specifically for a particular event.
 
 ## Build & Verification Workflow
 
